@@ -1,0 +1,115 @@
+{
+  "favorites": [
+    {
+      "id": "1763062189325",
+      "userId": 1,
+      "bookId": "QEj6CFFdN4sC",
+      "book": {
+        "id": "QEj6CFFdN4sC",
+        "title": "Java All-In-One Desk Reference For Dummies",
+        "author": "Doug Lowe",
+        "cover": "http://books.google.com/books/content?id=QEj6CFFdN4sC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "Eight minibooks comprising nearly 900 pages give developers the tips and techniques they need to get up and running on the new J2SE 6 (Java Standard Edition 6) and JDK 6 (Java Development Kit 6) This friendly, all-inclusive reference delivers the lowdown on Java language and syntax fundamentals as well as Java server-side programming, with explanations, reference information, and how-to instructions for both beginning and intermediate-to-advanced programmers Minibooks cover Java basics; programming basics; strings, arrays, and collections; programming techniques; Swing; Web programming; files and databases; and fun and games"
+      },
+      "addedAt": "2025-11-13T19:29:49.325Z"
+    },
+    {
+      "id": "1763062190472",
+      "userId": 1,
+      "bookId": "3qONWf0SI10C",
+      "book": {
+        "id": "3qONWf0SI10C",
+        "title": "Java All-In-One Desk Reference For Dummies",
+        "author": "Doug Lowe",
+        "cover": "http://books.google.com/books/content?id=3qONWf0SI10C&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "Nine minibooks filling more than 800 pages provide the world's five million-plus Java developers with a basic all-in-one programming reference Covers the recent release of the Java 2 Platform Standard Edition 5.0 and the new J2SE Development Kit 5.0 Starts with beginner topics including getting started with Java, using the Java development platform, and Web programming Expands into more advanced Java fundamentals such as object-oriented programming, working with arrays and collections, and creating user interfaces with Swing"
+      },
+      "addedAt": "2025-11-13T19:29:50.472Z"
+    },
+    {
+      "id": "1763062191306",
+      "userId": 1,
+      "bookId": "w9kLLI-0exgC",
+      "book": {
+        "id": "w9kLLI-0exgC",
+        "title": "HTML, XHTML, and CSS All-in-One Desk Reference For Dummies",
+        "author": "Andy Harris",
+        "cover": "http://books.google.com/books/content?id=w9kLLI-0exgC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "Want to build a killer Web site? Want to make it easy to keep your site up to date? You'll need to know how CSS, HTML, and XHTML work together. HTML, XHTML, and CSS All-In-One Desk Reference For Dummies makes that easy too! These eight minibooks get you started, explain standards, and help you connect all the dots to create sites with pizzazz. This handy, one-stop guide catches you up on XHTML basics and CSS fundamentals. You'll learn how to work with Positionable CSS to create floating elements, margins, and multi-column layouts, and you'll get up to speed on client-side programming with JavaScript. You'll also get the low-down on server side programming with PHP, creating a database with MySQL, and using Ajax on both client and server sides. You'll find out how to: Use templates and validators Manage information with lists and tables Turn lists of links into button bars Add style color and borders Create variables for data Add motion with basic DOM animation Work with arrays Add Flash functionality with AFLAX Build and manage a multipage site Choose and run your own server You don't need expensive or complicated software or a super-powerful computer to build a Web site that does all sorts of amazing things. All you need is a text editor and the clear, step-by-step guidance you'll find in HTML, XHTML, and CSS All-In-One Desk Reference For Dummies."
+      },
+      "addedAt": "2025-11-13T19:29:51.306Z"
+    },
+    {
+      "id": "1763067458201",
+      "userId": 2,
+      "bookId": "cFk-EAAAQBAJ",
+      "book": {
+        "id": "cFk-EAAAQBAJ",
+        "title": "JAVASCRIPT Programming",
+        "author": "Neos Thanh",
+        "cover": "http://books.google.com/books/content?id=cFk-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "This book brings for you all of knowledge you need to start multi-thread, FILE IO programming from basic to advance by JAVA language. Just by 19 LESSONS, you can analysis easily a game include: - Creating a new Thread - Thread Scheduling and Priority - Multithreading issues in Swing Applications - Thread Pool, Executor, Callable/Future - Avoid deadLock and how to make data synchronization - File and Directory - File I/O Basic to Advance There are many examples & case studies for the practice of programming. Let's enjoy it!"
+      },
+      "addedAt": "2025-11-13T20:57:38.202Z"
+    },
+    {
+      "id": "1763068957696",
+      "userId": 1,
+      "bookId": "PjWnEAAAQBAJ",
+      "book": {
+        "id": "PjWnEAAAQBAJ",
+        "title": "JavaScript Programming",
+        "author": "Richie Miller",
+        "cover": "http://books.google.com/books/content?id=PjWnEAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "If you want to discover how to work with JavaScript, this book is for you! 3 BOOKS IN 1 BUNDLE! · BOOK 1: JAVASCRIPT SECURITY DESIGN - CODE EXECUTION & VULNERABILITY EXPLOITATION · BOOK 2: JAVASCRIPT EXPRESSIONS - OPERATORS, LOOPS, & SWITCH STATEMENTS · BOOK 3: JAVASCRIPT WEB DEVELOPMENT - BUILDING REST APIS WITH NODE AND EXPRESS JS BUY THIS BOOK NOW AND GET STARTED TODAY!"
+      },
+      "addedAt": "2025-11-13T21:22:37.696Z"
+    },
+    {
+      "id": "1763395560909",
+      "userId": 3,
+      "bookId": "cFk-EAAAQBAJ",
+      "book": {
+        "id": "cFk-EAAAQBAJ",
+        "title": "JAVASCRIPT Programming",
+        "author": "Neos Thanh",
+        "cover": "http://books.google.com/books/content?id=cFk-EAAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+        "description": "This book brings for you all of knowledge you need to start multi-thread, FILE IO programming from basic to advance by JAVA language. Just by 19 LESSONS, you can analysis easily a game include: - Creating a new Thread - Thread Scheduling and Priority - Multithreading issues in Swing Applications - Thread Pool, Executor, Callable/Future - Avoid deadLock and how to make data synchronization - File and Directory - File I/O Basic to Advance There are many examples & case studies for the practice of programming. Let's enjoy it!"
+      },
+      "addedAt": "2025-11-17T16:06:00.909Z"
+    },
+    {
+      "id": "1763398755124",
+      "userId": 1,
+      "bookId": "1763060753474f0rb2xkxk",
+      "book": {
+        "id": "1763060753474f0rb2xkxk",
+        "title": "test5",
+        "author": "Evandro Silva",
+        "cover": "https://i.postimg.cc/GpP9s30K/Screenshot-2025-05-31-151249.png",
+        "description": "Admi Book\nA good snow man is hard to building"
+      },
+      "addedAt": "2025-11-17T16:59:15.124Z"
+    },
+    {
+      "id": "1763399516325",
+      "userId": 1,
+      "bookId": "d_EcEQAAQBAJ",
+      "book": {
+        "id": "d_EcEQAAQBAJ",
+        "title": "JAVASCRIPT PROGRAMMING",
+        "author": "NARAYAN CHANGDER",
+        "cover": "http://books.google.com/books/publisher/content?id=d_EcEQAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE73K29OrK6Vi1LA6AzuwL5VPKUGO5rSqoRyL9AuWZNXAP-JX_Jit6rmtjo4MywD30JlieABZEhphGF1nSMFgrqQGKOvlppRaT8soiPfdL_4Eqf42LeJkF5uBtxycIhwct3BB26hv&source=gbs_api",
+        "description": "<p>Note: Anyone can request the PDF version of this  practice set/workbook  by emailing me at cbsenet4u@gmail.com. You can also get full PDF books in quiz format on our youtube channel  https://www.youtube.com/@<wbr>smartquiziz. I will send you a PDF version of this workbook.</p>This book has been designed for candidates preparing for various competitive examinations. It contains many objective questions specifically designed for different exams. Answer keys are provided at the end of each page. It will undoubtedly serve as the best preparation material for aspirants. This book is an engaging quiz eBook for all and offers something for everyone. This book will satisfy the curiosity of most students while also challenging their trivia skills and introducing them to new information. Use this invaluable book to test your subject-matter expertise. Multiple-choice exams are a common assessment method that all prospective candidates must be familiar with in today?s academic environment. Although the majority of students are accustomed to this MCQ format, many are not well-versed in it. To achieve success in MCQ tests, quizzes, and trivia challenges, one requires test-taking techniques and skills in addition to subject knowledge. It also provides you with the skills and information you need to achieve a good score in challenging tests or competitive examinations. Whether you have studied the subject on your own, read for pleasure, or completed coursework, it will assess your knowledge and prepare you for competitive exams, quizzes, trivia, and more."
+      },
+      "addedAt": "2025-11-17T17:11:56.325Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "user@example.com",
+      "name": "Demo User"
+    }
+  ]
+}

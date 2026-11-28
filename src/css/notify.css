@@ -1,0 +1,48 @@
+/* arquivo global: src/css/notify.css */
+.q-notification.big-notify-box {
+  width: 500px !important;      /* largura fixa maior */
+  max-width: 95vw !important;   /* responsivo */
+  min-height: 190px !important; /* altura maior */
+  padding: 24px !important;
+  border-radius: 12px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: rgba(0, 153, 255, 0.20);
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* ajusta mensagem interna */
+.q-notification.big-notify-box .q-notification__message {
+  display: block;
+  width: 100%;
+  line-height: 1.3;
+}
+
+/* ajusta content/padding interno */
+.q-notification.big-notify-box .q-notification__content {
+  padding: 0 !important; /* já definimos padding no wrapper */
+}
+
+/* botões (actions) */
+.q-notification.big-notify-box .q-btn {
+  margin-left: 12px;
+}
+
+.glass-notify.q-notification {
+  background: rgba(0, 153, 255, 0.20) !important;
+  backdrop-filter: blur(10px) !important;
+  
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  border-radius: 16px !important;
+
+  padding: 20px !important;
+
+  color: white !important;
+  font-weight: 600;
+
+  width: 380px !important;
+}
